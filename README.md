@@ -21,9 +21,15 @@ Implementation Evidence
 
 The screenshots in the screenshots folder document selected stages of the project implementation.
 
-Screenshots
+## Screenshots
 
-See the screenshots/ folder for visual evidence of the project.
+### Project Implementation
+
+![Screenshot 1](IMG_0860.jpeg)
+
+![Screenshot 2](IMG_0861.jpeg)
+
+![Screenshot 3](IMG_0862.jpeg)
 
 Key Learnings
 
