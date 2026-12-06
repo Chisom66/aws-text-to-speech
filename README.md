@@ -36,3 +36,15 @@ Future Improvements
 * Add detailed setup and deployment instructions.
 * Include the application source code.
 * Document the architecture and workflow.
+
+
+
+### Source Code
+
+The Python implementation provided in this repository is a
+reconstructed version based on the project's available
+implementation screenshots and AWS resources.
+
+It demonstrates the integration of AWS Lambda, Amazon Polly,
+and Amazon S3 using the Boto3 SDK.
+
