@@ -1,2 +1,38 @@
-# aws-text-to-speech
-AWS-based text-to-speech application using Amazon Polly, S3, IAM and Python.
+AWS Text-to-Speech Application
+
+Project Overview
+
+This project demonstrates the use of Amazon Web Services (AWS) to convert text into speech using Amazon Polly.
+
+Technologies Used
+
+* AWS Polly
+* Amazon S3
+* AWS IAM
+* Python
+
+Project Objectives
+
+* Explore AWS text-to-speech capabilities.
+* Configure AWS services for text-to-speech processing.
+* Work with cloud storage and permissions.
+
+Implementation Evidence
+
+The screenshots in the screenshots folder document selected stages of the project implementation.
+
+Screenshots
+
+See the screenshots/ folder for visual evidence of the project.
+
+Key Learnings
+
+* Working with AWS Polly.
+* Understanding IAM permissions and access control.
+* Integrating AWS services in a cloud-based application.
+
+Future Improvements
+
+* Add detailed setup and deployment instructions.
+* Include the application source code.
+* Document the architecture and workflow.
